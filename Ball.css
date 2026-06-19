@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: chartreuse;
+}
+
+.players {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 150px 20px 0;
+}
+
+.player img {
+    height: 400px;
+    width: 200px;
+}
+
+.player-2 img {
+    height: 400px;
+    width: 200px;
+    transform: rotateY(-180deg);
+}
+
+.ball {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: red;
+    margin-top: -90px;
+    position: absolute;
+    animation-name: jump;   
+    animation-duration: 5s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+
+@keyframes jump {
+    0%, 100% {
+        left: 8%;
+        background-color: blue;
+    }
+
+    50% {
+        left: 87%;
+        background-color: red;
+    }
+}
